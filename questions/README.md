@@ -4,12 +4,17 @@ Capturing a question should take under a minute: only the frontmatter, title and
 
 ## Index
 
-None yet. Add one line per question: `- [Question](file-name.md)`
+Add one line per question: `- [Question](file-name.md)`
 
-To list the open ones, run this from the repo root:
+- [What does native-maven-plugin do beyond running native-image?](native-maven-plugin-mechanism.md)
+- [What does Spring Boot do in a native build before native-image runs?](spring-boot-native-build-mechanism.md)
+- [How does native-image trace which code goes into the binary?](native-image-code-tracing.md)
+- [How do you tell native-image about reflection it can't trace?](reflection-metadata.md)
+
+To list the ones not fully answered, run this from the repo root:
 
 ```bash
-grep -rl --exclude=README.md "^status: open" questions/
+grep -rlE --exclude=README.md "^status: (open|partial)" questions/
 ```
 
 ## Conventions
