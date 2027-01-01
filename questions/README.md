@@ -1,6 +1,6 @@
 # Questions
 
-Questions parked while building the POCs. Capturing one should take under a minute: only the frontmatter, title and context are required.
+Capturing a question should take under a minute: only the frontmatter, title and context are required.
 
 ## Index
 
@@ -16,9 +16,8 @@ grep -rl --exclude=README.md "^status: open" questions/
 
 - One question per file, all directly in this folder.
 - Name the file with a short slug and no number, e.g. `static-vs-dynamic-linking.md`.
-- `status` is `open`, `partial` or `answered`. It lives only in the question file, not in the index.
+- `status` is `open`, `partial` or `answered`. Keep it out of the index, so the two can't disagree.
 - `raised-in` is the POC folder where the question came up.
-- Mark each claim in an answer `[verified]` (say how it was checked) or `[unverified]`.
 
 ## Template
 
